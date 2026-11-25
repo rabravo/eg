@@ -29,25 +29,26 @@ custom-dir = ~/.eg
 
 | | | | | |
 |---|---|---|---|---|
-| adb | awk | basename | bc | bg |
-| blkid | brctl | bzip2 | chmod | claude |
-| conda | crontab | curl | cut | df |
-| diff | dig | dirname | dmesg | docker |
-| dot | du | eg | env | fg |
-| file | find | fzf | getfacl | gh |
-| git | gosu | head | ip | jobs |
-| jq | kill | ldd | lftp | ln |
-| lsblk | lsof | magick | mamba | mc |
-| mmv | mount | mtr | nc | netstat |
-| nmap | open | openssh | pdftk | ping |
-| printf | ps | read | readlink | rename |
-| rsync | screen | script | sed | set |
-| sort | split | srun | ssh | ssh-keygen |
-| strace | su | sudo | tail | tar |
-| tee | tmux | tr | trap | tree |
-| ulimit | umount | uniq | usermod | vim |
-| wait | wc | wget | xargs | xl-formulas |
-| xl-shortcuts | xset | xxd | yazi | zoxide |
+| ab_audio_trans-cribe-late | adb | awk | basename | bc |
+| bg | blkid | brctl | bzip2 | chmod |
+| claude | conda | crontab | curl | cut |
+| df | diff | dig | dirname | dmesg |
+| docker | dot | du | eg | env |
+| fg | file | find | fzf | getfacl |
+| gh | git | gosu | head | ip |
+| jobs | jq | kill | ldd | lftp |
+| ln | lsblk | lsof | magick | mamba |
+| mc | mmv | mount | mtr | nc |
+| netstat | nmap | open | openssh | pdftk |
+| ping | printf | ps | read | readlink |
+| rename | rsync | screen | script | sed |
+| set | sort | split | srun | ssh |
+| ssh-keygen | strace | su | sudo | tail |
+| tar | tee | tmux | tr | trap |
+| tree | ulimit | umount | uniq | usermod |
+| vim | wait | wc | wget | xargs |
+| xl-formulas | xl-shortcuts | xset | xxd | yazi |
+| zoxide | | | | |
 
 ## File format
 
