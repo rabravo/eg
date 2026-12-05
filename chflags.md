@@ -59,4 +59,10 @@ hide recursively (folder + all contents)
 - hidden flag hides from Finder and open/save dialogs, but not Terminal
 - To show hidden items temporarily in Finder: Cmd+Shift+.
 - To show hidden items in File Explorer: View → Show → Hidden items
+- If Desktop is missing from Finder under /Users/abravo but visible in Terminal, iCloud
+  sync is the cause — not chflags. When "Desktop & Documents Folders" is enabled in
+  iCloud settings, macOS hides the local ~/Desktop from Finder and shows iCloud Drive →
+  Desktop instead. Both paths point to the same content, kept in sync by the bird daemon.
+  Verify: ls ~/Desktop and ls ~/Library/Mobile\ Documents/com~apple~CloudDocs/Desktop
+  should list the same files.
 

@@ -30,25 +30,33 @@ custom-dir = ~/.eg
 | | | | | |
 |---|---|---|---|---|
 | ab_audio_trans-cribe-late | adb | awk | basename | bc |
-| bg | blkid | brctl | bzip2 | chmod |
-| claude | conda | crontab | curl | cut |
+| bg | blkid | brctl | brew | bzip2 |
+| chafa | chflags | chmod | claude | conda |
+| course-containers | crontab | cups | curl | cut |
 | df | diff | dig | dirname | dmesg |
-| docker | dot | du | eg | env |
-| fg | file | find | fzf | getfacl |
-| gh | git | gosu | head | ip |
-| jobs | jq | kill | ldd | lftp |
-| ln | lsblk | lsof | magick | mamba |
-| mc | mmv | mount | mtr | nc |
-| netstat | nmap | open | openssh | pdftk |
-| ping | printf | ps | read | readlink |
-| rename | rsync | screen | script | sed |
-| set | sort | split | srun | ssh |
-| ssh-keygen | strace | su | sudo | tail |
-| tar | tee | tmux | tr | trap |
-| tree | ulimit | umount | uniq | usermod |
-| vim | wait | wc | wget | xargs |
+| docker | dot | du | dup2 | eg |
+| env | execvp | ffmpeg | fg | file |
+| find | fork | fzf | getfacl | gh |
+| ghostty | gifsicle | git | gosu | head |
+| herdr | hstore | ip | java | jobs |
+| jq | kill | ldd | lftp | ln |
+| lsblk | lsof | magick | mamba | manpath |
+| mc | mmv | mongodb | mongosh | mount |
+| mtr | mysql | nc | neo4j | netstat |
+| nmap | nslookup | open | openssh | orientdb |
+| pdftk | ping | pipe | plr | postgis |
+| printf | ps | psql | pv | read |
+| readlink | redis-cli | rename | rsync | scp |
+| screen | script | sed | set | sfdisk |
+| sftp | signal | slowcat | sort | split |
+| sqlite3 | srun | ss | ssh | ssh-keygen |
+| strace | su | sudo | tail | tar |
+| taskset | tee | tmux | tr | traceroute |
+| trap | tree | typedb | ulimit | umount |
+| uniq | usermod | vim | wait | watchman |
+| wc | wget | whois | xargs | xcode |
 | xl-formulas | xl-shortcuts | xset | xxd | yazi |
-| zoxide | | | | |
+| youtube-dl | zip | zoxide | | |
 
 ## File format
 
