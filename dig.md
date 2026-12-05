@@ -50,3 +50,38 @@ check CNAME records
     dig www.example.com CNAME
 
 
+check SOA (start of authority) record
+
+    dig example.com SOA
+
+
+check TXT records (e.g. SPF, DKIM, domain verification)
+
+    dig example.com TXT
+
+
+check SRV records
+
+    dig _service._tcp.example.com SRV
+
+
+suppress extra output (no comments, stats, or question section)
+
+    dig +noall +answer example.com
+
+
+set query timeout in seconds
+
+    dig +time=2 example.com
+
+
+use TCP instead of UDP (for large responses)
+
+    dig +tcp example.com
+
+
+batch lookup from a file of domains
+
+    dig -f domains.txt +short
+
+

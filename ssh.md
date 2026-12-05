@@ -5,9 +5,49 @@ connect to a remote machine
     ssh user@remote.machine
 
 
+connect on a non-default port
+
+    ssh -p 2222 user@remote.machine
+
+
+connect with a specific identity file (key)
+
+    ssh -i ~/.ssh/id_ed25519 user@remote.machine
+
+
 connect through a proxy (jump host)
 
     ssh -J proxy.user@proxy.machine user@target.machine
+
+
+run a single command on the remote machine
+
+    ssh user@remote.machine "df -h"
+
+
+run a command and preserve terminal formatting
+
+    ssh -t user@remote.machine "top"
+
+
+copy SSH public key to a remote machine (enable key login)
+
+    ssh-copy-id user@remote.machine
+
+
+generate a new ED25519 key pair
+
+    ssh-keygen -t ed25519 -C "your_comment"
+
+
+check verbose connection output (useful for debugging)
+
+    ssh -v user@remote.machine
+
+
+forward remote port to local machine (reverse tunnel)
+
+    ssh -R 8080:localhost:3000 user@remote.machine
 
 
 

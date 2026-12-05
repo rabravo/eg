@@ -2,7 +2,42 @@
 
 sync a local folder to a backup folder (recursive, preserve links/times)
 
-    rsync -rltDv /path/to/folder/* /path/to/backup/
+    rsync -rltDv /path/to/folder/ /path/to/backup/
+
+
+sync local to remote (archive mode: recursive, links, perms, times, owner)
+
+    rsync -av /local/path/ user@remote.machine:/remote/path/
+
+
+sync remote to local
+
+    rsync -av user@remote.machine:/remote/path/ /local/path/
+
+
+delete files at destination that no longer exist at source
+
+    rsync -av --delete /local/path/ user@remote.machine:/remote/path/
+
+
+use a non-default SSH port
+
+    rsync -av -e "ssh -p 2222" /local/path/ user@remote.machine:/remote/path/
+
+
+use a specific SSH key
+
+    rsync -av -e "ssh -i ~/.ssh/id_ed25519" /local/path/ user@remote.machine:/remote/path/
+
+
+limit bandwidth in KB/s
+
+    rsync -av --bwlimit=500 /local/path/ user@remote.machine:/remote/path/
+
+
+show transfer progress per file
+
+    rsync -av --progress /local/path/ user@remote.machine:/remote/path/
 
 
 sync to a remote server, excluding specific directories
